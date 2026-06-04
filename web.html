@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sara Youssry 的网页设计作品展示">
+  <title>网页设计 - Sara Youssry</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="logo">SARA</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于</a></li>
+        <li><a href="graphic.html">平面</a></li>
+        <li><a href="video.html">视频</a></li>
+        <li><a href="web.html" class="active">网页</a></li>
+        <li><a href="ui.html">UI</a></li>
+        <li><a href="contact.html">联系</a></li>
+      </ul>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <section class="section" style="padding-top: 120px;">
+    <div class="container">
+      <h2 class="section-title">网页设计作品</h2>
+      <p class="section-subtitle">企业官网、电商平台、响应式网站等</p>
+      
+      <div class="works-grid">
+        <div class="work-card" onclick="location.href='detail.html?id=2'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=modern%20website%20homepage%20design%20clean%20minimalist%20UI%20white%20background&image_size=landscape_16_9" alt="企业官网重设计">
+          <div class="work-card-content">
+            <h3 class="work-card-title">企业官网重设计</h3>
+            <span class="work-card-category">企业网站</span>
+          </div>
+        </div>
+        
+        <div class="work-card" onclick="location.href='detail.html?id=6'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=e-commerce%20website%20design%20modern%20clean%20UI%20shopping%20interface&image_size=landscape_16_9" alt="电商平台设计">
+          <div class="work-card-content">
+            <h3 class="work-card-title">电商平台设计</h3>
+            <span class="work-card-category">电商网站</span>
+          </div>
+        </div>
+        
+        <div class="work-card" onclick="location.href='detail.html?id=16'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=portfolio%20website%20design%20creative%20modern%20clean%20white%20background&image_size=landscape_16_9" alt="设计师作品集网站">
+          <div class="work-card-content">
+            <h3 class="work-card-title">设计师作品集网站</h3>
+            <span class="work-card-category">个人网站</span>
+          </div>
+        </div>
+        
+        <div class="work-card" onclick="location.href='detail.html?id=17'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=landing%20page%20design%20modern%20minimalist%20conversion%20focused%20clean&image_size=landscape_16_9" alt="产品落地页设计">
+          <div class="work-card-content">
+            <h3 class="work-card-title">产品落地页设计</h3>
+            <span class="work-card-category">Landing Page</span>
+          </div>
+        </div>
+        
+        <div class="work-card" onclick="location.href='detail.html?id=18'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=blog%20website%20design%20modern%20clean%20reading%20friendly%20white&image_size=landscape_16_9" alt="博客平台设计">
+          <div class="work-card-content">
+            <h3 class="work-card-title">博客平台设计</h3>
+            <span class="work-card-category">内容平台</span>
+          </div>
+        </div>
+        
+        <div class="work-card" onclick="location.href='detail.html?id=19'">
+          <img src="https://neeko-copilot.bytedance.net/api/text2image?prompt=saas%20website%20design%20tech%20modern%20professional%20clean%20white&image_size=landscape_16_9" alt="SaaS产品网站">
+          <div class="work-card-content">
+            <h3 class="work-card-title">SaaS产品网站</h3>
+            <span class="work-card-category">科技网站</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于</a>
+        <a href="graphic.html">作品</a>
+        <a href="contact.html">联系</a>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+        <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <p>&copy; 2024 Sara Youssry. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
